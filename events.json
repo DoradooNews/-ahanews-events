@@ -1,7 +1,7 @@
 {
   "status_code": 200,
-  "count": 12,
-  "locations_loaded": 319,
+  "count": 13,
+  "locations_loaded": 318,
   "events": [
     {
       "title": "Sammlung konkret – Dialog mit Maja Rieder",
@@ -60,7 +60,7 @@
     {
       "title": "Kunstausstellung: Zakir Makhdoomi",
       "date": "2026-11-07T16:00:00+01:00",
-      "city": "Thun",
+      "city": "",
       "url": "https://eventfrog.ch/de/p/kunst-ausstellungen/ausstellung/kunstausstellung-zakir-makhdoomi-thun-7513245525178624290.html",
       "image": "https://res.eventfrog.net/makhdoomi-img-0467-XERQ53GG.webp?_=1791297323000",
       "category": "",
@@ -69,7 +69,7 @@
     {
       "title": "Kunstausstellung: Marco Benedetti",
       "date": "2026-11-07T16:00:00+01:00",
-      "city": "Thun",
+      "city": "",
       "url": "https://eventfrog.ch/de/p/kunst-ausstellungen/ausstellung/kunstausstellung-marco-benedetti-thun-7513241510558592753.html",
       "image": "https://res.eventfrog.net/benedetti-flyer002-V0XAKTKY.webp?_=1791296366000",
       "category": "",
@@ -87,7 +87,7 @@
     {
       "title": "Concert of improvisation: Piano & Guitar",
       "date": "2026-11-20T20:00:00+01:00",
-      "city": "",
+      "city": "Basel",
       "url": "https://eventfrog.ch/en/p/concerts/other-music-genres/concert-of-improvisation-piano-guitar-basel-7528752797220638594.html",
       "image": "https://res.eventfrog.net/01concert-of-improvisation-in-basel-WXH5LTEC.webp?_=1794994546000",
       "category": "",
@@ -108,6 +108,15 @@
       "city": "",
       "url": "https://eventfrog.ch/de/p/gesundheit-spiritualitaet/gesundheit-wohlbefinden/detox-saftfasten-fuer-heilsame-regeneration-im-fastenhotel-laeufelfingen-7356327541341179880.html",
       "image": "https://res.eventfrog.net/production_res_public/banner-eventfrog-784px-x-479px-inten-6JRHY51O.webp?_=1783286407000",
+      "category": "",
+      "debug_has_basel": true
+    },
+    {
+      "title": "Sanft entgiften und neue Kraft schöpfen im Fastenhotel",
+      "date": "2026-11-29T15:00:00+01:00",
+      "city": "",
+      "url": "https://eventfrog.ch/de/p/gesundheit-spiritualitaet/gesundheit-wohlbefinden/sanft-entgiften-und-neue-kraft-schoepfen-im-fastenhotel-laeufelfingen-7354086125886009330.html",
+      "image": "https://res.eventfrog.net/production_res_public/banner-eventfrog-784px-x-479px-saftf-H5ZVA84B.webp?_=1783238433000",
       "category": "",
       "debug_has_basel": true
     }
