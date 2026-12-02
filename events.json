@@ -1,7 +1,7 @@
 {
   "status_code": 200,
-  "count": 13,
-  "locations_loaded": 325,
+  "count": 12,
+  "locations_loaded": 319,
   "events": [
     {
       "title": "Anjali Yoga Teacher Training",
@@ -49,20 +49,20 @@
       "debug_has_basel": true
     },
     {
-      "title": "Kunstausstellung: Zakir Makhdoomi",
+      "title": "Kunstausstellung: Marco Benedetti",
       "date": "2026-11-07T16:00:00+01:00",
-      "city": "",
-      "url": "https://eventfrog.ch/de/p/kunst-ausstellungen/ausstellung/kunstausstellung-zakir-makhdoomi-thun-7513245525178624290.html",
-      "image": "https://res.eventfrog.net/makhdoomi-img-0467-XERQ53GG.webp?_=1791297323000",
+      "city": "Thun",
+      "url": "https://eventfrog.ch/de/p/kunst-ausstellungen/ausstellung/kunstausstellung-marco-benedetti-thun-7513241510558592753.html",
+      "image": "https://res.eventfrog.net/benedetti-flyer002-V0XAKTKY.webp?_=1791296366000",
       "category": "",
       "debug_has_basel": true
     },
     {
-      "title": "Kunstausstellung: Marco Benedetti",
+      "title": "Kunstausstellung: Zakir Makhdoomi",
       "date": "2026-11-07T16:00:00+01:00",
-      "city": "",
-      "url": "https://eventfrog.ch/de/p/kunst-ausstellungen/ausstellung/kunstausstellung-marco-benedetti-thun-7513241510558592753.html",
-      "image": "https://res.eventfrog.net/benedetti-flyer002-V0XAKTKY.webp?_=1791296366000",
+      "city": "Thun",
+      "url": "https://eventfrog.ch/de/p/kunst-ausstellungen/ausstellung/kunstausstellung-zakir-makhdoomi-thun-7513245525178624290.html",
+      "image": "https://res.eventfrog.net/makhdoomi-img-0467-XERQ53GG.webp?_=1791297323000",
       "category": "",
       "debug_has_basel": true
     },
@@ -78,7 +78,7 @@
     {
       "title": "Concert of improvisation: Piano & Guitar",
       "date": "2026-11-20T20:00:00+01:00",
-      "city": "",
+      "city": "Basel",
       "url": "https://eventfrog.ch/en/p/concerts/other-music-genres/concert-of-improvisation-piano-guitar-basel-7528752797220638594.html",
       "image": "https://res.eventfrog.net/01concert-of-improvisation-in-basel-WXH5LTEC.webp?_=1794994546000",
       "category": "",
@@ -87,7 +87,7 @@
     {
       "title": "BelleVue «fern und doch so nah»",
       "date": "2026-11-22T11:00:00+01:00",
-      "city": "Basel",
+      "city": "",
       "url": "https://eventfrog.ch/de/p/kunst-ausstellungen/fotografie/bellevue-fern-und-doch-so-nah-basel-7523319149314984356.html",
       "image": "https://res.eventfrog.net/fotografie-regine-flury-9F2D41RZ.webp?_=1793699354000",
       "category": "",
@@ -108,15 +108,6 @@
       "city": "Läufelfingen",
       "url": "https://eventfrog.ch/de/p/gesundheit-spiritualitaet/gesundheit-wohlbefinden/sanft-entgiften-und-neue-kraft-schoepfen-im-fastenhotel-laeufelfingen-7354086125886009330.html",
       "image": "https://res.eventfrog.net/production_res_public/banner-eventfrog-784px-x-479px-saftf-H5ZVA84B.webp?_=1783238433000",
-      "category": "",
-      "debug_has_basel": true
-    },
-    {
-      "title": "B.ARBIE in Not",
-      "date": "2026-12-01T00:00:00+01:00",
-      "city": "",
-      "url": "https://eventfrog.ch/de/p/freizeit-ausfluege/gruppen-spiele/b-arbie-in-not-basel-7525592308672121073.html",
-      "image": "https://res.eventfrog.net/titelbild-MI0ZBOOL.webp",
       "category": "",
       "debug_has_basel": true
     }
