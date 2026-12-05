@@ -1,7 +1,7 @@
 {
   "status_code": 200,
-  "count": 12,
-  "locations_loaded": 315,
+  "count": 9,
+  "locations_loaded": 316,
   "events": [
     {
       "title": "Anjali Yoga Teacher Training",
@@ -22,18 +22,9 @@
       "debug_has_basel": true
     },
     {
-      "title": "SON CUBANO – Aufbaustufe für erfahrene Anfänger:innen",
-      "date": "2026-09-12T14:00:00+02:00",
-      "city": "Basel",
-      "url": "https://eventfrog.ch/de/p/kurse-seminare/musik-tanz/son-cubano-aufbaustufe-fuer-erfahrene-anfaenger-innen-basel-7453842737651001704.html",
-      "image": "https://res.eventfrog.net/production_res_public/bsc-web-flyer-son-cubano-2026-b-quer-3247DIU7.webp?_=1783471639000",
-      "category": "",
-      "debug_has_basel": true
-    },
-    {
       "title": "AFROCUBANO – Aufbaustufe für erfahrene Anfänger:innen",
       "date": "2026-09-12T15:30:00+02:00",
-      "city": "Basel",
+      "city": "",
       "url": "https://eventfrog.ch/de/p/kurse-seminare/musik-tanz/afrocubano-aufbaustufe-fuer-erfahrene-anfaenger-innen-basel-7453863078964258469.html",
       "image": "https://res.eventfrog.net/production_res_public/bsc-web-flyer-afrocubano-2026-b-quer-3CZYDBJZ.webp?_=1783471145000",
       "category": "",
@@ -42,7 +33,7 @@
     {
       "title": "Markus Müller – Kantonale Kunstsammlung",
       "date": "2026-10-24T00:00:00+02:00",
-      "city": "Teufen AR",
+      "city": "",
       "url": "https://eventfrog.ch/de/p/kunst-ausstellungen/markus-mueller-kantonale-kunstsammlung-teufen-ar-7518064786338251604.html",
       "image": "https://res.eventfrog.net/markus-mueller-kantonale-kunstsammlung.webp?_=1792446323000",
       "category": "",
@@ -90,24 +81,6 @@
       "city": "",
       "url": "https://eventfrog.ch/de/p/kunst-ausstellungen/fotografie/bellevue-fern-und-doch-so-nah-basel-7523319149314984356.html",
       "image": "https://res.eventfrog.net/fotografie-regine-flury-9F2D41RZ.webp?_=1793699354000",
-      "category": "",
-      "debug_has_basel": true
-    },
-    {
-      "title": "Detox Saftfasten für heilsame Regeneration im Fastenhotel",
-      "date": "2026-11-22T15:00:00+01:00",
-      "city": "",
-      "url": "https://eventfrog.ch/de/p/gesundheit-spiritualitaet/gesundheit-wohlbefinden/detox-saftfasten-fuer-heilsame-regeneration-im-fastenhotel-laeufelfingen-7356327541341179880.html",
-      "image": "https://res.eventfrog.net/production_res_public/banner-eventfrog-784px-x-479px-inten-6JRHY51O.webp?_=1783286407000",
-      "category": "",
-      "debug_has_basel": true
-    },
-    {
-      "title": "Sanft entgiften und neue Kraft schöpfen im Fastenhotel",
-      "date": "2026-11-29T15:00:00+01:00",
-      "city": "",
-      "url": "https://eventfrog.ch/de/p/gesundheit-spiritualitaet/gesundheit-wohlbefinden/sanft-entgiften-und-neue-kraft-schoepfen-im-fastenhotel-laeufelfingen-7354086125886009330.html",
-      "image": "https://res.eventfrog.net/production_res_public/banner-eventfrog-784px-x-479px-saftf-H5ZVA84B.webp?_=1783238433000",
       "category": "",
       "debug_has_basel": true
     }
