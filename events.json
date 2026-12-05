@@ -1,7 +1,7 @@
 {
   "status_code": 200,
-  "count": 9,
-  "locations_loaded": 316,
+  "count": 8,
+  "locations_loaded": 313,
   "events": [
     {
       "title": "Anjali Yoga Teacher Training",
@@ -18,15 +18,6 @@
       "city": "",
       "url": "https://eventfrog.ch/de/p/messen/messe/get-your-esncard-7501596808767880194.html",
       "image": "https://res.eventfrog.net/119595823-1453085271556990-320296969-XZ4N0MAF.webp",
-      "category": "",
-      "debug_has_basel": true
-    },
-    {
-      "title": "AFROCUBANO – Aufbaustufe für erfahrene Anfänger:innen",
-      "date": "2026-09-12T15:30:00+02:00",
-      "city": "",
-      "url": "https://eventfrog.ch/de/p/kurse-seminare/musik-tanz/afrocubano-aufbaustufe-fuer-erfahrene-anfaenger-innen-basel-7453863078964258469.html",
-      "image": "https://res.eventfrog.net/production_res_public/bsc-web-flyer-afrocubano-2026-b-quer-3CZYDBJZ.webp?_=1783471145000",
       "category": "",
       "debug_has_basel": true
     },
