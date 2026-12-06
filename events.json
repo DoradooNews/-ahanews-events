@@ -1,7 +1,7 @@
 {
   "status_code": 200,
-  "count": 8,
-  "locations_loaded": 313,
+  "count": 9,
+  "locations_loaded": 316,
   "events": [
     {
       "title": "Anjali Yoga Teacher Training",
@@ -33,7 +33,7 @@
     {
       "title": "Kunstausstellung: Zakir Makhdoomi",
       "date": "2026-11-07T16:00:00+01:00",
-      "city": "",
+      "city": "Thun",
       "url": "https://eventfrog.ch/de/p/kunst-ausstellungen/ausstellung/kunstausstellung-zakir-makhdoomi-thun-7513245525178624290.html",
       "image": "https://res.eventfrog.net/makhdoomi-img-0467-XERQ53GG.webp?_=1791297323000",
       "category": "",
@@ -42,9 +42,18 @@
     {
       "title": "Kunstausstellung: Marco Benedetti",
       "date": "2026-11-07T16:00:00+01:00",
-      "city": "",
+      "city": "Thun",
       "url": "https://eventfrog.ch/de/p/kunst-ausstellungen/ausstellung/kunstausstellung-marco-benedetti-thun-7513241510558592753.html",
       "image": "https://res.eventfrog.net/benedetti-flyer002-V0XAKTKY.webp?_=1791296366000",
+      "category": "",
+      "debug_has_basel": true
+    },
+    {
+      "title": "tanzbar",
+      "date": "2026-11-18T20:00:00+01:00",
+      "city": "Luzern",
+      "url": "https://eventfrog.ch/de/p/partys/disco/tanzbar-luzern-7524122499166039467.html",
+      "image": "https://res.eventfrog.net/production_res_public/party-disco-HJRI1830-VMRA1YMR.webp?_=1783397006000",
       "category": "",
       "debug_has_basel": true
     },
