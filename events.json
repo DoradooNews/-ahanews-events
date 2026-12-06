@@ -1,7 +1,7 @@
 {
   "status_code": 200,
-  "count": 9,
-  "locations_loaded": 316,
+  "count": 7,
+  "locations_loaded": 309,
   "events": [
     {
       "title": "Anjali Yoga Teacher Training",
@@ -24,7 +24,7 @@
     {
       "title": "Markus Müller – Kantonale Kunstsammlung",
       "date": "2026-10-24T00:00:00+02:00",
-      "city": "",
+      "city": "Teufen AR",
       "url": "https://eventfrog.ch/de/p/kunst-ausstellungen/markus-mueller-kantonale-kunstsammlung-teufen-ar-7518064786338251604.html",
       "image": "https://res.eventfrog.net/markus-mueller-kantonale-kunstsammlung.webp?_=1792446323000",
       "category": "",
@@ -45,24 +45,6 @@
       "city": "Thun",
       "url": "https://eventfrog.ch/de/p/kunst-ausstellungen/ausstellung/kunstausstellung-marco-benedetti-thun-7513241510558592753.html",
       "image": "https://res.eventfrog.net/benedetti-flyer002-V0XAKTKY.webp?_=1791296366000",
-      "category": "",
-      "debug_has_basel": true
-    },
-    {
-      "title": "tanzbar",
-      "date": "2026-11-18T20:00:00+01:00",
-      "city": "Luzern",
-      "url": "https://eventfrog.ch/de/p/partys/disco/tanzbar-luzern-7524122499166039467.html",
-      "image": "https://res.eventfrog.net/production_res_public/party-disco-HJRI1830-VMRA1YMR.webp?_=1783397006000",
-      "category": "",
-      "debug_has_basel": true
-    },
-    {
-      "title": "Junge Kunsttalente 2026",
-      "date": "2026-11-20T19:00:00+01:00",
-      "city": "",
-      "url": "https://eventfrog.ch/de/p/kunst-ausstellungen/vernissage/junge-kunsttalente-2026-laufen-7491188896421707270.html",
-      "image": "https://res.eventfrog.net/production_res_public/junge2026-neu-WS7KQ2PA.webp?_=1786522606000",
       "category": "",
       "debug_has_basel": true
     },
