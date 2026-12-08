@@ -1,7 +1,7 @@
 {
   "status_code": 200,
   "count": 7,
-  "locations_loaded": 306,
+  "locations_loaded": 305,
   "events": [
     {
       "title": "Get your ESNcard",
@@ -15,7 +15,7 @@
     {
       "title": "Markus Müller – Kantonale Kunstsammlung",
       "date": "2026-10-24T00:00:00+02:00",
-      "city": "Teufen AR",
+      "city": "",
       "url": "https://eventfrog.ch/de/p/kunst-ausstellungen/markus-mueller-kantonale-kunstsammlung-teufen-ar-7518064786338251604.html",
       "image": "https://res.eventfrog.net/markus-mueller-kantonale-kunstsammlung.webp?_=1792446323000",
       "category": "",
@@ -60,7 +60,7 @@
     {
       "title": "​Jahresausstellung der Bündner Künstlerinnen und Künstler",
       "date": "2026-12-06T00:00:00+01:00",
-      "city": "",
+      "city": "Chur",
       "url": "https://eventfrog.ch/de/p/kunst-ausstellungen/jahresausstellung-der-buendner-kuenstlerinnen-und-kuenstler-chur-7527864012538695150.html",
       "image": "https://res.eventfrog.net/jahresausstellung-der-buendner-kuens-6KYNUVXT.webp?_=1794782639000",
       "category": "",
