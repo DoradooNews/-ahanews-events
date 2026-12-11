@@ -1,7 +1,7 @@
 {
   "status_code": 200,
   "count": 8,
-  "locations_loaded": 334,
+  "locations_loaded": 368,
   "events": [
     {
       "title": "Get your ESNcard",
@@ -15,7 +15,7 @@
     {
       "title": "Markus Müller – Kantonale Kunstsammlung",
       "date": "2026-10-24T00:00:00+02:00",
-      "city": "Teufen AR",
+      "city": "",
       "url": "https://eventfrog.ch/de/p/kunst-ausstellungen/markus-mueller-kantonale-kunstsammlung-teufen-ar-7518064786338251604.html",
       "image": "https://res.eventfrog.net/markus-mueller-kantonale-kunstsammlung.webp?_=1792446323000",
       "category": "",
@@ -69,7 +69,7 @@
     {
       "title": "Komödie mit dem Ypsilontheater im Pulpo",
       "date": "2026-12-09T20:00:00+01:00",
-      "city": "",
+      "city": "Basel",
       "url": "https://eventfrog.ch/de/p/theater-buehne/komoedie/komoedie-mit-dem-ypsilontheater-im-pulpo-basel-7521194111807833138.html",
       "image": "https://res.eventfrog.net/img-0931-JNKXBZPT.webp?_=1793194667000",
       "category": "",
