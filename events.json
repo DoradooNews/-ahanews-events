@@ -1,7 +1,7 @@
 {
   "status_code": 200,
-  "count": 8,
-  "locations_loaded": 368,
+  "count": 9,
+  "locations_loaded": 371,
   "events": [
     {
       "title": "Get your ESNcard",
@@ -15,7 +15,7 @@
     {
       "title": "Markus Müller – Kantonale Kunstsammlung",
       "date": "2026-10-24T00:00:00+02:00",
-      "city": "",
+      "city": "Teufen AR",
       "url": "https://eventfrog.ch/de/p/kunst-ausstellungen/markus-mueller-kantonale-kunstsammlung-teufen-ar-7518064786338251604.html",
       "image": "https://res.eventfrog.net/markus-mueller-kantonale-kunstsammlung.webp?_=1792446323000",
       "category": "",
@@ -42,7 +42,7 @@
     {
       "title": "Concert of improvisation: Piano & Guitar",
       "date": "2026-11-20T20:00:00+01:00",
-      "city": "",
+      "city": "Basel",
       "url": "https://eventfrog.ch/en/p/concerts/other-music-genres/concert-of-improvisation-piano-guitar-basel-7528752797220638594.html",
       "image": "https://res.eventfrog.net/01concert-of-improvisation-in-basel-WXH5LTEC.webp?_=1794994546000",
       "category": "",
@@ -60,7 +60,7 @@
     {
       "title": "​Jahresausstellung der Bündner Künstlerinnen und Künstler",
       "date": "2026-12-06T00:00:00+01:00",
-      "city": "",
+      "city": "Chur",
       "url": "https://eventfrog.ch/de/p/kunst-ausstellungen/jahresausstellung-der-buendner-kuenstlerinnen-und-kuenstler-chur-7527864012538695150.html",
       "image": "https://res.eventfrog.net/jahresausstellung-der-buendner-kuens-6KYNUVXT.webp?_=1794782639000",
       "category": "",
@@ -72,6 +72,15 @@
       "city": "Basel",
       "url": "https://eventfrog.ch/de/p/theater-buehne/komoedie/komoedie-mit-dem-ypsilontheater-im-pulpo-basel-7521194111807833138.html",
       "image": "https://res.eventfrog.net/img-0931-JNKXBZPT.webp?_=1793194667000",
+      "category": "",
+      "debug_has_basel": true
+    },
+    {
+      "title": "Rhythmische Gymnastik        2. Internationaler Basilisk Cup",
+      "date": "2026-12-11T18:00:00+01:00",
+      "city": "",
+      "url": "https://eventfrog.ch/de/p/sport-fitness/turnen/rhythmische-gymnastik-2-internationaler-basilisk-cup-basel-7528101241286600447.html",
+      "image": "https://res.eventfrog.net/basilisk-dezember-2026-ticket-froga--X4K5Z1N4.webp?_=1794842159000",
       "category": "",
       "debug_has_basel": true
     }
