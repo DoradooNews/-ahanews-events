@@ -1,7 +1,7 @@
 {
   "status_code": 200,
   "count": 10,
-  "locations_loaded": 267,
+  "locations_loaded": 264,
   "events": [
     {
       "title": "Sonderausstellung: Badekuren im Entdeckerland",
@@ -42,7 +42,7 @@
     {
       "title": "Markus Müller – Kantonale Kunstsammlung",
       "date": "2026-10-24T00:00:00+02:00",
-      "city": "Teufen AR",
+      "city": "",
       "url": "https://eventfrog.ch/de/p/kunst-ausstellungen/markus-mueller-kantonale-kunstsammlung-teufen-ar-7518064786338251604.html",
       "image": "https://res.eventfrog.net/markus-mueller-kantonale-kunstsammlung.webp?_=1792446323000",
       "category": "",
@@ -51,7 +51,7 @@
     {
       "title": "Kunstausstellung: Zakir Makhdoomi",
       "date": "2026-11-07T16:00:00+01:00",
-      "city": "",
+      "city": "Thun",
       "url": "https://eventfrog.ch/de/p/kunst-ausstellungen/ausstellung/kunstausstellung-zakir-makhdoomi-thun-7513245525178624290.html",
       "image": "https://res.eventfrog.net/makhdoomi-img-0467-XERQ53GG.webp?_=1791297323000",
       "category": "",
@@ -60,7 +60,7 @@
     {
       "title": "Kunstausstellung: Marco Benedetti",
       "date": "2026-11-07T16:00:00+01:00",
-      "city": "",
+      "city": "Thun",
       "url": "https://eventfrog.ch/de/p/kunst-ausstellungen/ausstellung/kunstausstellung-marco-benedetti-thun-7513241510558592753.html",
       "image": "https://res.eventfrog.net/benedetti-flyer002-V0XAKTKY.webp?_=1791296366000",
       "category": "",
@@ -78,7 +78,7 @@
     {
       "title": "​Jahresausstellung der Bündner Künstlerinnen und Künstler",
       "date": "2026-12-06T00:00:00+01:00",
-      "city": "",
+      "city": "Chur",
       "url": "https://eventfrog.ch/de/p/kunst-ausstellungen/jahresausstellung-der-buendner-kuenstlerinnen-und-kuenstler-chur-7527864012538695150.html",
       "image": "https://res.eventfrog.net/jahresausstellung-der-buendner-kuens-6KYNUVXT.webp?_=1794782639000",
       "category": "",
