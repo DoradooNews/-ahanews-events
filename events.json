@@ -1,7 +1,7 @@
 {
   "status_code": 200,
   "count": 10,
-  "locations_loaded": 252,
+  "locations_loaded": 250,
   "events": [
     {
       "title": "Sonderausstellung: Badekuren im Entdeckerland",
@@ -24,7 +24,7 @@
     {
       "title": "Anjali Yoga Teacher Training",
       "date": "2026-08-29T08:00:00+02:00",
-      "city": "",
+      "city": "Basel",
       "url": "https://eventfrog.ch/de/p/kurse-seminare/sport-fitness/anjali-yoga-teacher-training-basel-7452289049140710493.html",
       "image": "https://res.eventfrog.net/production_res_public/whatsapp-image-2026-03-02-at-16-01-3-RJLGMMQK.webp?_=1783467767000",
       "category": "",
@@ -78,7 +78,7 @@
     {
       "title": "​Jahresausstellung der Bündner Künstlerinnen und Künstler",
       "date": "2026-12-06T00:00:00+01:00",
-      "city": "Chur",
+      "city": "",
       "url": "https://eventfrog.ch/de/p/kunst-ausstellungen/jahresausstellung-der-buendner-kuenstlerinnen-und-kuenstler-chur-7527864012538695150.html",
       "image": "https://res.eventfrog.net/jahresausstellung-der-buendner-kuens-6KYNUVXT.webp?_=1794782639000",
       "category": "",
