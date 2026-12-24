@@ -1,12 +1,12 @@
 {
   "status_code": 200,
   "count": 10,
-  "locations_loaded": 254,
+  "locations_loaded": 252,
   "events": [
     {
       "title": "Sonderausstellung: Badekuren im Entdeckerland",
       "date": "2026-03-14T00:00:00+01:00",
-      "city": "",
+      "city": "Liestal",
       "url": "https://eventfrog.ch/de/p/kunst-ausstellungen/ausstellung/sonderausstellung-badekuren-im-entdeckerland-liestal-7428069626829907382.html",
       "image": "https://res.eventfrog.net/production_res_public/ch-blk-liestal-rahausstrasse-noble-g-SOO4KS63.webp?_=1783404200000",
       "category": "",
@@ -15,7 +15,7 @@
     {
       "title": "Sammlung konkret – Dialog mit Maja Rieder",
       "date": "2026-08-22T00:00:00+02:00",
-      "city": "Olten",
+      "city": "",
       "url": "https://eventfrog.ch/de/p/kunst-ausstellungen/ausstellung/sammlung-konkret-dialog-mit-maja-rieder-olten-7469753139828123720.html",
       "image": "https://res.eventfrog.net/production_res_public/mr-SS84YSZ5-LSL5RTX4-EH6S07R4.webp?_=1783498961000",
       "category": "",
@@ -78,7 +78,7 @@
     {
       "title": "​Jahresausstellung der Bündner Künstlerinnen und Künstler",
       "date": "2026-12-06T00:00:00+01:00",
-      "city": "",
+      "city": "Chur",
       "url": "https://eventfrog.ch/de/p/kunst-ausstellungen/jahresausstellung-der-buendner-kuenstlerinnen-und-kuenstler-chur-7527864012538695150.html",
       "image": "https://res.eventfrog.net/jahresausstellung-der-buendner-kuens-6KYNUVXT.webp?_=1794782639000",
       "category": "",
@@ -87,7 +87,7 @@
     {
       "title": "Komödie mit dem Ypsilontheater im Pulpo",
       "date": "2026-12-09T20:00:00+01:00",
-      "city": "Basel",
+      "city": "",
       "url": "https://eventfrog.ch/de/p/theater-buehne/komoedie/komoedie-mit-dem-ypsilontheater-im-pulpo-basel-7521194111807833138.html",
       "image": "https://res.eventfrog.net/img-0931-JNKXBZPT.webp?_=1793194667000",
       "category": "",
