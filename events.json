@@ -1,12 +1,12 @@
 {
   "status_code": 200,
-  "count": 10,
+  "count": 8,
   "locations_loaded": 246,
   "events": [
     {
       "title": "Sonderausstellung: Badekuren im Entdeckerland",
       "date": "2026-03-14T00:00:00+01:00",
-      "city": "",
+      "city": "Liestal",
       "url": "https://eventfrog.ch/de/p/kunst-ausstellungen/ausstellung/sonderausstellung-badekuren-im-entdeckerland-liestal-7428069626829907382.html",
       "image": "https://res.eventfrog.net/production_res_public/ch-blk-liestal-rahausstrasse-noble-g-SOO4KS63.webp?_=1783404200000",
       "category": "",
@@ -45,24 +45,6 @@
       "city": "",
       "url": "https://eventfrog.ch/de/p/kunst-ausstellungen/markus-mueller-kantonale-kunstsammlung-teufen-ar-7518064786338251604.html",
       "image": "https://res.eventfrog.net/markus-mueller-kantonale-kunstsammlung.webp?_=1792446323000",
-      "category": "",
-      "debug_has_basel": true
-    },
-    {
-      "title": "Kunstausstellung: Zakir Makhdoomi",
-      "date": "2026-11-07T16:00:00+01:00",
-      "city": "",
-      "url": "https://eventfrog.ch/de/p/kunst-ausstellungen/ausstellung/kunstausstellung-zakir-makhdoomi-thun-7513245525178624290.html",
-      "image": "https://res.eventfrog.net/makhdoomi-img-0467-XERQ53GG.webp?_=1791297323000",
-      "category": "",
-      "debug_has_basel": true
-    },
-    {
-      "title": "Kunstausstellung: Marco Benedetti",
-      "date": "2026-11-07T16:00:00+01:00",
-      "city": "",
-      "url": "https://eventfrog.ch/de/p/kunst-ausstellungen/ausstellung/kunstausstellung-marco-benedetti-thun-7513241510558592753.html",
-      "image": "https://res.eventfrog.net/benedetti-flyer002-V0XAKTKY.webp?_=1791296366000",
       "category": "",
       "debug_has_basel": true
     },
