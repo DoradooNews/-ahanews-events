@@ -1,12 +1,12 @@
 {
   "status_code": 200,
   "count": 8,
-  "locations_loaded": 246,
+  "locations_loaded": 247,
   "events": [
     {
       "title": "Sonderausstellung: Badekuren im Entdeckerland",
       "date": "2026-03-14T00:00:00+01:00",
-      "city": "Liestal",
+      "city": "",
       "url": "https://eventfrog.ch/de/p/kunst-ausstellungen/ausstellung/sonderausstellung-badekuren-im-entdeckerland-liestal-7428069626829907382.html",
       "image": "https://res.eventfrog.net/production_res_public/ch-blk-liestal-rahausstrasse-noble-g-SOO4KS63.webp?_=1783404200000",
       "category": "",
