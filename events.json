@@ -1,7 +1,7 @@
 {
   "status_code": 200,
-  "count": 8,
-  "locations_loaded": 246,
+  "count": 6,
+  "locations_loaded": 232,
   "events": [
     {
       "title": "Sonderausstellung: Badekuren im Entdeckerland",
@@ -31,18 +31,9 @@
       "debug_has_basel": true
     },
     {
-      "title": "Get your ESNcard",
-      "date": "2026-09-04T13:10:00+02:00",
-      "city": "",
-      "url": "https://eventfrog.ch/de/p/messen/messe/get-your-esncard-7501596808767880194.html",
-      "image": "https://res.eventfrog.net/119595823-1453085271556990-320296969-XZ4N0MAF.webp",
-      "category": "",
-      "debug_has_basel": true
-    },
-    {
       "title": "Markus Müller – Kantonale Kunstsammlung",
       "date": "2026-10-24T00:00:00+02:00",
-      "city": "",
+      "city": "Teufen AR",
       "url": "https://eventfrog.ch/de/p/kunst-ausstellungen/markus-mueller-kantonale-kunstsammlung-teufen-ar-7518064786338251604.html",
       "image": "https://res.eventfrog.net/markus-mueller-kantonale-kunstsammlung.webp?_=1792446323000",
       "category": "",
@@ -63,15 +54,6 @@
       "city": "Chur",
       "url": "https://eventfrog.ch/de/p/kunst-ausstellungen/jahresausstellung-der-buendner-kuenstlerinnen-und-kuenstler-chur-7527864012538695150.html",
       "image": "https://res.eventfrog.net/jahresausstellung-der-buendner-kuens-6KYNUVXT.webp?_=1794782639000",
-      "category": "",
-      "debug_has_basel": true
-    },
-    {
-      "title": "Komödie mit dem Ypsilontheater im Pulpo",
-      "date": "2026-12-09T20:00:00+01:00",
-      "city": "Basel",
-      "url": "https://eventfrog.ch/de/p/theater-buehne/komoedie/komoedie-mit-dem-ypsilontheater-im-pulpo-basel-7521194111807833138.html",
-      "image": "https://res.eventfrog.net/img-0931-JNKXBZPT.webp?_=1793194667000",
       "category": "",
       "debug_has_basel": true
     }
